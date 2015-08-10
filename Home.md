@@ -1,4 +1,5 @@
 Welcome to the Transcribe wiki!
+
 This software was developed when a client posed the following problem.
 1. We took a bunch of surveys written on paper in the field where there is no or unreliable internet access.
 2. We need to get the results into my Stata box back in the states.  
