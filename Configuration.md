@@ -1,12 +1,12 @@
 The Config.php file contains the settings that determine questions.  If you look at the file, you'll see that there are three different types of settings.  Section Variables, Section table details, and Section Questions.   
 
 1.	Section Variables - lets you turn sections on or off (i.e. appear or not appear in the software) 
-i.	EX: $settings['Section1'] = true; 
+-	EX: $settings['Section1'] = true; 
 
 2.	Section table details - allows you to set up the SQL lite tables where data is stored. This section is a bit trickier, but if you follow the examples you should be fine. This section is made up of two different types of questions 
-a.	The Section SQL – assuming that the answer should be stored as a number, you can copy the above line and change the names Village,Cell,Sector etc with names you designate for your questions. These names should be one word with no spaces. 
-i.	EX: $settings['Section1sql'] = "Id INTEGER PRIMARY KEY, Village int, Cell int, Sector datetime, District varchar(50), Patrick int"; 
-b.	b. The Section Cols - This is a list of the names you designated from a) above with ‘Id’ added to the beginning. 
+-	The Section SQL – assuming that the answer should be stored as a number, you can copy the above line and change the names Village,Cell,Sector etc with names you designate for your questions. These names should be one word with no spaces. 
+*	EX: $settings['Section1sql'] = "Id INTEGER PRIMARY KEY, Village int, Cell int, Sector datetime, District varchar(50), Patrick int"; 
+-	b. The Section Cols - This is a list of the names you designated from a) above with ‘Id’ added to the beginning. 
 i.	EX: $settings['Section1cols'] = "Id,Village,Cell,Sector,District,Patrick"; 
 
 3.	Section Questions – Here is where we actually designate the questions. Here we have an entry for each individual question. [NOTE: It is very important to list the questions in the order they appear above in the Section table details] 
