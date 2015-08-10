@@ -13,8 +13,11 @@ EX: $settings['Section1cols'] = "Id,Village,Cell,Sector,District,Patrick";
 **Section Questions**– Here is where we actually designate the questions. Here we have an entry for each individual question. [NOTE: It is very important to list the questions in the order they appear above in the Section table details] 
 
 EX-1: $Section1[] = array('Village',1,'#',0,'hhiya sailors, what village??');
+
 EX-2: $Section1[] = array('District',1,'A','District0','');
+
 EX-3: $Section1[] = array('Landesa is..',2,'0|baller;1|superballer;2|awesome;',1,'');
+
 EX-4: $Section1[] = array('Sector',1,'D','1/1/1990','');
 
 Notice that the first word is $Section1[], make sure you change this for each Section. For example you might have five lines that start $Section1[], and then 3 that start $Section2[], etc 
