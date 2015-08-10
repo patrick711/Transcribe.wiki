@@ -10,7 +10,7 @@ EX: $settings['Section1sql'] = "Id INTEGER PRIMARY KEY, Village int, Cell int, S
 2. The Section Cols - This is a list of the names you designated from a) above with ‘Id’ added to the beginning. 
 EX: $settings['Section1cols'] = "Id,Village,Cell,Sector,District,Patrick"; 
 
-**Section Questions **– Here is where we actually designate the questions. Here we have an entry for each individual question. [NOTE: It is very important to list the questions in the order they appear above in the Section table details] 
+**Section Questions**– Here is where we actually designate the questions. Here we have an entry for each individual question. [NOTE: It is very important to list the questions in the order they appear above in the Section table details] 
 
 EX-1: $Section1[] = array('Village',1,'#',0,'hhiya sailors, what village??');
 EX-2: $Section1[] = array('District',1,'A','District0','');
